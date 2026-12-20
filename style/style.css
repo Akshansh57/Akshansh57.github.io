@@ -79,11 +79,12 @@ h1, h2, h3 { font-family: "Bricolage Grotesque", "DM Sans", sans-serif; line-hei
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.4rem; }
 .card { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; transition: border-color .2s, transform .2s; }
 .card:hover { border-color: var(--yellow); transform: translateY(-3px); }
-.card .media { aspect-ratio: 16 / 10; background: repeating-linear-gradient(45deg, #1f1f1c, #1f1f1c 12px, #232320 12px, #232320 24px); display: grid; place-items: center; color: var(--muted); font-size: .85rem; }
-.card .media img, .card .media video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.card .media { position: relative; overflow: hidden; aspect-ratio: 16 / 10; background: repeating-linear-gradient(45deg, #1f1f1c, #1f1f1c 12px, #232320 12px, #232320 24px); display: grid; place-items: center; color: var(--muted); font-size: .85rem; }
+/* every image and video fills the same 16:10 frame */
+.card .media img, .card .media video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; background: #0f0f0e; }
 .card .body { padding: 1.2rem 1.3rem 1.4rem; display: flex; flex-direction: column; gap: .7rem; flex: 1; }
 .card h3 { font-size: 1.3rem; }
-.card p { color: var(--muted); font-size: .98rem; }
+.card p { color: var(--muted); font-size: .98rem; flex: 1; } /* pushes links and tags to the same line on every card */
 .card .chips { margin-top: auto; }
 .card .chip { font-size: .8rem; padding: .1rem .6rem; }
 .links { display: flex; gap: 1.2rem; flex-wrap: wrap; }
@@ -91,10 +92,10 @@ h1, h2, h3 { font-family: "Bricolage Grotesque", "DM Sans", sans-serif; line-hei
 .links a:hover { border-bottom-color: var(--yellow); }
 
 /* Project image carousel */
-.card .media.carousel { position: relative; display: block; }
-.track { display: flex; width: 100%; height: 100%; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none; }
+.card .media.carousel { display: block; }
+.track { position: absolute; inset: 0; display: flex; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none; }
 .track::-webkit-scrollbar { display: none; }
-.slide { flex: 0 0 100%; height: 100%; scroll-snap-align: start; display: grid; place-items: center; }
+.slide { position: relative; flex: 0 0 100%; height: 100%; scroll-snap-align: start; }
 .nav-btn {
   position: absolute; top: 50%; transform: translateY(-50%); width: 2rem; height: 2rem; padding: 0 0 .15rem;
   border-radius: 50%; border: 1px solid var(--line); background: rgba(19,19,18,.8); color: var(--text);
