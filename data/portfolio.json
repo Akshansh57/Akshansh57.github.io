@@ -1,0 +1,135 @@
+{
+  "profile": {
+    "name": "Akshansh Dhiman",
+    "role": "Robotics & Software Engineer",
+    "tagline": "I build things at the intersection of robotics, software, AI, and mechanical design.",
+    "status": "MS student at UC San Diego · Open to robotics and software internships",
+    "location": "San Diego, California",
+    "photo": "media/profile.jpg",
+    "resume": "media/resume.pdf",
+    "about": [
+      "I'm a graduate of IIT Mandi (B.Tech in Mechanical Engineering, minor in Computer Science) and I'm now pursuing an MS in Intelligent Systems, Robotics, and Control at UC San Diego. I enjoy building things that blend robotics, software, AI, and mechanical design.",
+      "At EVA Bharat, I designed structural mounts for large-scale LED installations, integrated AI into creative workflows, built the company website, and worked with clients and investors. At Vector Robotics, I spent six months as a Robotics Engineer Intern working on SLAM, path planning, and navigation for autonomous systems.",
+      "I'm always happy to connect with people building interesting things."
+    ]
+  },
+  "socials": [
+    { "label": "Email", "url": "mailto:akshansh57@gmail.com" },
+    { "label": "GitHub", "url": "https://github.com/Akshansh57/" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/akshanshdhiman/" }
+  ],
+  "skills": [
+    { "group": "Programming", "items": ["Python", "C++", "MATLAB", "SQL"] },
+    { "group": "Machine Learning & Vision", "items": ["TensorFlow", "Keras", "Scikit-learn", "OpenCV", "Gesture Recognition"] },
+    { "group": "Data", "items": ["NumPy", "Pandas", "Matplotlib", "BeautifulSoup"] },
+    { "group": "Robotics", "items": ["ROS", "SLAM", "Path Planning", "Autonomous Navigation", "Actuator Control"] },
+    { "group": "Simulation & CAD", "items": ["NVIDIA Isaac Sim", "SolidWorks", "ANSYS Workbench", "MATLAB/Simulink"] },
+    { "group": "Web", "items": ["HTML", "CSS", "JavaScript"] }
+  ],
+  "experience": [
+    {
+      "title": "Robotics Engineer Intern",
+      "org": "Vector Robotics",
+      "period": "Jan 2026 – Jun 2026",
+      "points": [
+        "Contributed to SLAM-based localization and pose estimation for autonomous systems operating in unknown environments.",
+        "Refined path planning and navigation algorithms to improve obstacle avoidance and environment-aware navigation.",
+        "Configured and tuned actuator and joint control for a humanoid robotic arm, focusing on coordinated motion and manipulation."
+      ]
+    },
+    {
+      "title": "Operations Officer",
+      "org": "EVA Bharat (formerly EVA Ad Ventures)",
+      "period": "Dec 2023 – May 2025",
+      "points": [
+        "Integrated RIFE deep learning models into the video ad pipeline, improving animation smoothness and reducing rendering time.",
+        "Developed and maintained the company website using HTML, CSS, and JavaScript.",
+        "Designed structural wall mounts for LED display installations weighing up to 7 tons.",
+        "Represented the company to investors and clients."
+      ]
+    },
+    {
+      "title": "Engineering Intern",
+      "org": "NCC Limited",
+      "period": "Jun 2021 – Aug 2021",
+      "points": [
+        "Ran CFD simulations in SolidWorks and MATLAB to evaluate fluid flow performance and suggested design changes that reduced flow losses."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Astronomical Star Restoration & Detection",
+      "description": "A team project on restoring and detecting stars in astronomical images degraded by light pollution and motion blur. I worked on the motion blur portion of the pipeline.",
+      "tags": ["Computer Vision", "Image Restoration", "Astronomy"],
+      "images": [],
+      "videos": [],
+      "links": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/Akshit0601/Astronomical-Star-Restoration-Detection-Under-Light-Pollution-and-Motion-Blur"
+        }
+        ]
+    },
+    {
+      "title": "University Rover Challenge 2022",
+      "description": "Designed and fabricated a rocker-bogie suspension system for a planetary rover, and contributed to ROS-based robotic control and NVIDIA Isaac simulation.",
+      "tags": ["ROS", "NVIDIA Isaac Sim", "Mechanical Design"],
+      "image": ["media/urc1.jpg","media/urc2.jpg","media/urc3.jpg","media/urc4.jpg","media/urc5.jpg"],
+      "video": ["media/urc1.mp4", "media/urc2.mp4"]
+    },
+    {
+      "title": "Hasta Bhasha – Gesture-to-Speech System",
+      "description": "A MEMS sensor-based gesture recognition system that combines computer vision and machine learning classification to convert hand gestures into text and speech.",
+      "tags": ["Computer Vision", "Machine Learning", "MEMS Sensors"],
+      "image": "",
+      "video": "",
+      "links": [{ "label": "GitHub profile", "url": "https://github.com/Akshansh57/" }]
+    },
+    {
+      "title": "3D Printing of Carbon Structures",
+      "description": "Final-year research project: designed and fabricated small-scale PLA structures for pyrolysis-based carbon conversion, then evaluated thermal deformation and shrinkage through experiments and quantitative analysis.",
+      "tags": ["Research", "3D Printing", "Materials"],
+      "image": "",
+      "video": "",
+      "links": [{ "label": "GitHub profile", "url": "https://github.com/Akshansh57/" }]
+    },
+    {
+      "title": "Code Collaborator",
+      "description": "A collaborative whiteboard with real-time sync built on socket.io, developed as a team project for the Systems Practicum course.",
+      "tags": ["JavaScript", "socket.io"],
+      "image": "",
+      "video": "",
+      "links": [{ "label": "GitHub profile", "url": "https://github.com/Akshansh57/" }]
+    },
+    {
+      "title": "CSGO Match Statistics Analysis",
+      "description": "A Python web scraping and data analysis pipeline that extracts game match statistics with BeautifulSoup for predictive analytics.",
+      "tags": ["Python", "BeautifulSoup", "Data"],
+      "image": "",
+      "video": "",
+      "links": [{ "label": "GitHub profile", "url": "https://github.com/Akshansh57/" }]
+    }
+  ],
+  "education": [
+    {
+      "school": "University of California, San Diego",
+      "degree": "M.S. in Intelligent Systems, Robotics and Control",
+      "period": "2026 – Present",
+      "details": "San Diego, CA"
+    },
+    {
+      "school": "Indian Institute of Technology (IIT) Mandi",
+      "degree": "B.Tech. in Mechanical Engineering, Minor in Computer Science",
+      "period": "2019 – 2023",
+      "details": "CGPA 7.74/10 · Coursework: Data Structures and Algorithms, Data Handling and Visualization, Computer Graphics and Game Design, Modelling and Simulation, Finite Element Method"
+    }
+  ],
+  "achievements": [
+    { "year": "", "title": "1st Place – Algodo Weapon Design Competition", "detail": "" },
+    { "year": "", "title": "3rd Place – Line Follower Robot Competition", "detail": "" },
+    { "year": "", "title": "Quarterfinalist – Swadeshi Microprocessor Challenge", "detail": "" },
+    { "year": "2023", "title": "Qualified GATE 2023", "detail": "" },
+    { "year": "", "title": "Qualified JEE Advanced", "detail": "" }
+  ]
+}
